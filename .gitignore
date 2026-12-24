@@ -1,0 +1,21 @@
+# Altium Designer & EDA temporary / generated files
+History/
+__Previews/
+Project Logs for */
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.html
+*.LOG
+*.ldb
+
+# Microsoft Office / Excel lock files
+~$*.xlsx
+~$*.xls
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.bak
